@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5e8eb;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+header {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+header h2 {
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+}
+
+.login {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    background: #ff7043;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hero {
+    background: white;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 8%;
+}
+
+.content {
+    width: 50%;
+}
+
+.content h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.content p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.content a {
+    margin-left: 12px;
+}
+
+.picture {
+    width: 43%;
+    height: 320px;
+    position: relative;
+}
+
+.picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.members {
+    position: absolute;
+    top: 10px;
+    left: -15px;
+    background: #17675c;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.brands {
+    display: flex;
+    gap: 25px;
+    margin-top: 45px;
+    color: #666;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .content, .picture {
+        width: 100%;
+    }
+
+    .content h1 {
+        font-size: 32px;
+    }
+}
